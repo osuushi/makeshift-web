@@ -1,7 +1,7 @@
 {
-  "tag": "web-20261208T123153Z",
-  "timestamp": "2026-12-08T12:31:53.189Z",
-  "commit": "861441720c9622862e85ca67a0ca6605c08a8a59",
+  "tag": "web-20261214T013409Z",
+  "timestamp": "2026-12-14T01:34:09.177Z",
+  "commit": "03d3f3b4f43a1891cad0520cd6d0eccdc3ca86a2",
   "repository": "osuushi/makeshift",
   "webExceptions": "wasm"
 }
